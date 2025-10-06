@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCarModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<CarModel>
+		<Name>Aventador SVJ</Name>
+		<ImagePath>/Images/lamborghini_aventador.png</ImagePath>
+		<RtfFilePath>../../../Data/StartUpData/Aventador SVJ.rtf</RtfFilePath>
+		<DateAdded>2023-05-10T00:00:00</DateAdded>
+		<HorsePower>770</HorsePower>
+	</CarModel>
+	<CarModel>
+		<Name>Huracán EVO</Name>
+		<ImagePath>/Images/lamborghini-hurracan-evo.png</ImagePath>
+		<RtfFilePath>../../../Data/StartUpData/Huracán EVO.rtf</RtfFilePath>
+		<DateAdded>2023-07-15T00:00:00</DateAdded>
+		<HorsePower>640</HorsePower>
+	</CarModel>
+	<CarModel>
+		<Name>Urus</Name>
+		<ImagePath>/Images/Lamborghini-Urus.png</ImagePath>
+		<RtfFilePath>../../../Data/StartUpData/Urus.rtf</RtfFilePath>
+		<DateAdded>2024-01-22T00:00:00</DateAdded>
+		<HorsePower>666</HorsePower>
+	</CarModel>
+</ArrayOfCarModel>
